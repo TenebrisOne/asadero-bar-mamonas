@@ -1,284 +1,163 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Título de la página (aparece en los resultados de búsqueda) -->
-    <title>Asadero Bar mamona's | Los mejores cortes de carne en Guamal Meta</title>
-
-    <!-- Meta Etiqueta de verificación del dominio -->
-    <meta name="google-site-verification" content="1rJwTbfsMVmz8_BeaJgBDo8UgiZSGZ84QlWQHLFrlfI" />
-
-    <!-- Meta Descripción (aparece debajo del título en los resultados) -->
-    <meta name="description"
+<meta charset="UTF-8">
+<title>Asadero Bar mamona's | Los mejores cortes de carne en Guamal Meta</title>
+<meta name="google-site-verification" content="1rJwTbfsMVmz8_BeaJgBDo8UgiZSGZ84QlWQHLFrlfI" />
+<meta name="description"
         content="Disfruta de los mejores cortes de carne asada en Meta, Colombia. Ubicados en cll 10 # 2-04. Abiertos de lunes a domingo de 06:00 a 21:00. ¡Haz tu pedido por WhatsApp!">
-
-
-    <!-- Palabras clave (keywords) -->
-    <meta name="keywords"
+<meta name="keywords"
         content="asadero, asadero cerca a mi ubicación, carne asada, restaurante, cerca a mi ubicación, Guamal, Meta, Alto Ariari, Acacías, San Martín, Castilla, Humadea, cortes de carne, reservaciones, pedidos a domicilio">
-
-    <!-- Autor -->
-    <meta name="HabacucDev" content="Asadero Bar mamona's">
-
-    <!-- Open Graph (para redes sociales) -->
-    <meta property="og:title" content="Asadero Bar mamona's | Los mejores cortes de carne en Guamal">
-    <meta property="og:description"
+<meta name="HabacucDev" content="Asadero Bar mamona's">
+<meta property="og:title" content="Asadero Bar mamona's | Los mejores cortes de carne en Guamal">
+<meta property="og:description"
         content="Disfruta de los mejores cortes de carne asada en Guamal. Reserva tu mesa o pide a domicilio. Ambiente familiar y sabores únicos.">
-
-    <meta property="og:img" content="/images/logo.jpeg">
-    <meta property="og:url" content="https://asaderobar-mamonas.web.app/">
-
-    <!-- Favicon (ícono en la pestaña del navegador) -->
-    <link rel="icon" type="img/x-icon" href="/images/favicon.ico">
-
-    <!-- Link Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/css/bootstrap.min.css" rel="stylesheet" 
-        integrity="sha384-wEmeIV1mKuiNpC+IOBjI7aAzPcEZeedi5yW5f2yOq55WWLwNGmvvx4Um1vskeMj0" crossorigin="anonymous"> 
-
-    <!-- Hojas de estilo -->
-    <!-- <link rel="stylesheet" href="/css/bootstrap.min.css"> -->
-    <link rel="stylesheet" href="/css/styles.css"> 
-
-    <!-- Fuentes de Google -->
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Animate.css for animations -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+<meta property="og:image" content="/images/logo.jpeg">
+<meta property="og:url" content="https://asaderobar-mamonas.web.app/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#19120e">
+<link rel="icon" href="/images/favicon.ico">
+<link rel="preload" as="image" href="images/fondo.jpg">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/scripts.js" defer></script>
 </head>
-
-
-<body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">Asadero Bar Mamona's</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="inicio" class="hero-section">
-        <div class="container">
-            <h1 class="animate__animated animate__fadeInDown hero-title">Bienvenidos a Asadero Bar Mamona's</h1>
-            <p class="animate__animated animate__fadeInUp">Disfruta de los cortes de carne más jugosos y sabrosos del
-                Meta, Colombia.</p>
-            <a href="https://wa.me/573133416863?text=Hola,%20quiero%20hacer%20un%20pedido" target="_blank"
-                class="btn btn-success animate__animated animate__fadeIn">
-                <i class="fab fa-whatsapp"></i> Haz tu pedido por WhatsApp
-            </a>
-        </div>
-    </section>
-
-    <!-- Sección de Especialidades -->
-    <section id="especialidades" class="container my-5" 
-        style="color: #000; text-shadow: 2px 2px 0 #f0f0f0, -2px 2px 0 #f0f0f0, 2px -2px 0 #f0f0f0, -2px -2px 0 #f0f0f0;">
-        <h2 class="text-center mb-4">Nuestras Especialidades</h2>
-        <div class="row">
-            <!-- Carne Asada -->
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 animate__animated animate__fadeInLeft">
-                    <img src="images/platos/carne-asada.jpg" class="card-img-top img-plato" alt="Carne Asada">
-                    <div class="card-body">
-                        <h5 class="card-title">Carne Asada</h5>
-                        <p class="card-text">Delicioso corte de carne asada al carbón.</p>
-                        <a href="https://wa.me/573133416863?text=Hola,%20quiero%20pedir%20una%20deliciosa%20Carne%20Asada"
-                            class="btn btn-success" style="border: none; color: #000;" target="_blank">
-                            <i class="fab fa-whatsapp" style="border: none;"></i> Pedir por WhatsApp
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Mojarra -->
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 animate__animated animate__fadeInUp">
-                    <img src="images/platos/mojarra.jpg" class="card-img-top img-plato" alt="Mojarra">
-                    <div class="card-body">
-                        <h5 class="card-title">Mojarra</h5>
-                        <p class="card-text">Mojarra frita acompañada de patacones y ensalada.</p>
-                        <a href="https://wa.me/573133416863?text=Hola,%20quiero%20pedir%20Mojarra"
-                            class="btn btn-success" style="border: none; color: #000;" target="_blank">
-                            <i class="fab fa-whatsapp" style="border: none;"></i> Pedir por WhatsApp
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Patacón Relleno -->
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 animate__animated animate__fadeInRight">
-                    <img src="images/platos/patacon-relleno.jpg" class="card-img-top img-plato" alt="Patacón Relleno">
-                    <div class="card-body">
-                        <h5 class="card-title">Patacón Relleno</h5>
-                        <p class="card-text">Patacón crujiente relleno de carne desmechada, queso y guacamole.</p>
-                        <a href="https://wa.me/573133416863?text=Hola,%20quiero%20pedir%20Patacón%20Relleno"
-                            class="btn btn-success" style="border: none; color: #000;" target="_blank">
-                            <i class="fab fa-whatsapp" style="border: none;"></i> Pedir por WhatsApp
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Hamburguesa -->
-            <div class="col-md-4 mb-4">
-                <div class="card h-100 animate__animated animate__fadeInLeft">
-                    <img src="images/platos/hamburguesa.jpg" class="card-img-top img-plato" alt="Hamburguesa">
-                    <div class="card-body">
-                        <h5 class="card-title">Hamburguesa</h5>
-                        <p class="card-text">Hamburguesa jugosa con queso, tocino y vegetales frescos.</p>
-                        <a href="https://wa.me/573133416863?text=Hola,%20quiero%20pedir%20Hamburguesa"
-                            class="btn btn-success" style="border: none; color: #000;" target="_blank">
-                            <i class="fab fa-whatsapp" style="border: none;"></i> Pedir por WhatsApp
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sección de Testimonios -->
-    <section id="testimonios" class="testimonios-section py-5">
-        <div class="container">
-            <h2 class="text-center mb-4">Lo que dicen nuestros clientes</h2>
-            <div id="testimoniosCarousel" class="carousel slide" data-bs-ride="carousel">
-                <!-- Indicadores -->
-                <div class="carousel-indicators">
-                    <button type="button" data-bs-target="#testimoniosCarousel" data-bs-slide-to="0"
-                        class="active"></button>
-                    <button type="button" data-bs-target="#testimoniosCarousel" data-bs-slide-to="1"></button>
-                    <button type="button" data-bs-target="#testimoniosCarousel" data-bs-slide-to="2"></button>
-                    <button type="button" data-bs-target="#testimoniosCarousel" data-bs-slide-to="3"></button>
-                </div>
-
-                <!-- Carrusel -->
-                <div class="carousel-inner">
-                    <!-- Testimonio 1 -->
-                    <div class="carousel-item active">
-                        <div class="testimonio-card">
-                            <img src="images/testimonios/cliente1.jpg" class="testimonio-img" alt="Cliente 1">
-                            <div class="testimonio-text">
-                                <p>"¡La mejor carne que he probado! Siempre que puedo, vengo aquí."</p>
-                                <p><strong>- Juan Pérez</strong></p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Testimonio 2 -->
-                    <div class="carousel-item">
-                        <div class="testimonio-card">
-                            <img src="images/testimonios/cliente2.jpg" class="testimonio-img" alt="Cliente 2">
-                            <div class="testimonio-text">
-                                <p>"El ambiente es increíble y la carne siempre está en su punto."</p>
-                                <p><strong>- María Gómez</strong></p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Testimonio 3 -->
-                    <div class="carousel-item">
-                        <div class="testimonio-card">
-                            <img src="images/testimonios/cliente3.jpg" class="testimonio-img" alt="Cliente 3">
-                            <div class="testimonio-text">
-                                <p>"Recomiendo el asado de tira, ¡es espectacular!"</p>
-                                <p><strong>- Carlos López</strong></p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Testimonio 4 -->
-                    <div class="carousel-item">
-                        <div class="testimonio-card">
-                            <img src="images/testimonios/cliente4.jpg" class="testimonio-img" alt="Cliente 4">
-                            <div class="testimonio-text">
-                                <p>"El servicio es excelente y los precios son justos."</p>
-                                <p><strong>- Ana Rodríguez</strong></p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Controles -->
-                <button class="carousel-control-prev" type="button" data-bs-target="#testimoniosCarousel"
-                    data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon"></span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#testimoniosCarousel"
-                    data-bs-slide="next">
-                    <span class="carousel-control-next-icon"></span>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sección de Información de Contacto -->
-    <section id="contacto" class="container my-5">
-        <h2 class="text-center mb-4 titulo-contacto">Contacto</h2>
-        <div class="row">
-            <div class="col-md-6 d-flex justify-content-start">
-                <div class="fondo-oscuro-1 p-4 rounded">
-                    <h3 class="subtitulo-contacto">Dirección</h3>
-                    <p class="texto-contacto">cll 10 # 2-04, Meta, Colombia</p>
-                </div>
-            </div>
-            <div class="col-md-6 d-flex justify-content-end">
-                <div class="fondo-oscuro-2 p-4 rounded">
-                    <h3 class="subtitulo-contacto">Horario de Atención</h3>
-                    <p class="texto-contacto">Lunes a Domingo: 06:00 - 21:00</p>
-                </div>
-            </div>
-        </div>
-        <div class="text-center mt-4">
-            <a href="tel:+573133416863" target="_blank" class="btn btn-primary">
-                <i class="fas fa-phone"></i> Llamar al +57 313 341 6863
-            </a>
-            <a href="tel:+573136079066" target="_blank" class="btn btn-primary">
-                <i class="fas fa-phone"></i> Llamar al +57 313 607 9066
-            </a>
-        </div>
-    </section>
-
-
-
-    <!-- Footer -->
-    <footer class="bg-dark text-white text-center py-4">
-        <p>&copy; <span id="current-year"></span> Asadero Bar Mamona's. Todos los derechos reservados.</p>
-        <div class="social-icons">
-            <a href="https://facebook.com/people/Asadero-Restaurante-Bar-Mamonas/100063804300216/" target="_blank"
-                class="text-light mx-2"><i class="fab fa-facebook"></i></a>
-            <a href="https://www.instagram.com/asaderobarmamonas?igsh=bTAyNm8zNm92cnM5" target="_blank"
-                class="text-light mx-2"><i class="fab fa-instagram"></i></a>
-            <a href="https://wa.me/573133416863" class="text-light mx-2"><i class="fab fa-whatsapp"></i></a>
-        </div>
-        <p class="developer-info">
+<body class="home-page">
+<div class="scene" aria-hidden="true">
+<div class="scene-photo">
+</div>
+<div class="scene-light">
+</div>
+</div>
+<canvas id="ambient-fx" aria-hidden="true">
+</canvas>
+<canvas id="celebration-fx" aria-hidden="true">
+</canvas><a class="skip" href="#main">Saltar al contenido</a>
+<header class="navbar" id="site-header">
+<div class="nav-wrap"><a class="navbar-brand brand" href="index.html"><img src="images/logo.jpeg" width="52" height="52" alt=""><span><strong>MAMONA’S</strong><small>ASADERO · BAR</small></span></a><button class="navbar-toggler icon-button" type="button" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir navegación"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<nav id="navbarNav" aria-label="Navegación principal"><a class="nav-link" href="#inicio">Inicio</a><a class="nav-link" href="#especialidades">Especialidades</a><a class="nav-link" href="menu.html">Menú</a><a class="nav-link" href="#testimonios">Testimonios</a><a class="nav-link" href="#contacto">Contacto</a>
+</nav><a class="nav-order" href="https://wa.me/573133416863?text=Hola,%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7c-2 2 3 8 6 8l2-2-3-1-1 1-3-3 1-1-1-2z"/></svg><span>Pedir ahora</span></a>
+</div>
+</header>
+<main id="main">
+<section id="inicio" class="hero-section wrap">
+<div class="hero-copy"><span class="eyebrow hero-enter">Guamal, Meta · Colombia</span><h1 class="hero-title hero-enter">El sabor<br>del <em>Llano.</em></h1>
+<div class="hero-rule hero-enter">
+</div><p class="hero-enter hero-intro">Bienvenidos a Asadero Bar Mamona's. Disfruta los cortes de carne más jugosos y sabrosos del Meta.</p>
+<div class="hero-actions hero-enter"><a class="button primary" href="https://wa.me/573133416863?text=Hola,%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7c-2 2 3 8 6 8l2-2-3-1-1 1-3-3 1-1-1-2z"/></svg><span>Haz tu pedido por WhatsApp</span></a><a class="button outline" href="menu.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Explorar menú</span></a>
+</div>
+<div class="hero-caption hero-enter"><span class="signal"></span> Parrilla al carbón <span class="dot">·</span> Abierto todos los días</div>
+</div>
+<div class="hero-side" aria-hidden="true"><span>01</span><i></i><span>EL ARTE DEL ASADO</span>
+</div><a class="scroll-cue" href="#especialidades"><span>Descubre nuestras especialidades</span><span aria-hidden="true">↓</span></a>
+</section>
+<section id="especialidades" class="section wrap">
+<div class="section-heading split reveal">
+<div><span class="eyebrow">01 / De la parrilla a tu mesa</span><h2>Nuestras<br><em>especialidades.</em></h2>
+</div><p>Cuatro formas de disfrutar el sabor de Mamona's. Elige tu plato y haz tu pedido directamente.</p>
+</div>
+<div class="dish-grid">
+<article class="card dish reveal" style="--delay:0ms">
+<div class="dish-image"><img class="img-plato" src="images/platos/carne-asada.jpg" alt="Carne Asada" loading="lazy" decoding="async"><span class="dish-index">01</span>
+</div>
+<div class="card-body"><h3 class="card-title">Carne Asada</h3><p class="card-text">Delicioso corte de carne asada al carbón.</p><a class="dish-order" href="https://wa.me/573133416863?text=Hola,%20quiero%20pedir%20una%20deliciosa%20Carne%20Asada" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7c-2 2 3 8 6 8l2-2-3-1-1 1-3-3 1-1-1-2z"/></svg><span>Pedir por WhatsApp</span></a>
+</div>
+</article>
+<article class="card dish reveal" style="--delay:75ms">
+<div class="dish-image"><img class="img-plato" src="images/platos/mojarra.jpg" alt="Mojarra" loading="lazy" decoding="async"><span class="dish-index">02</span>
+</div>
+<div class="card-body"><h3 class="card-title">Mojarra</h3><p class="card-text">Mojarra frita acompañada de patacones y ensalada.</p><a class="dish-order" href="https://wa.me/573133416863?text=Hola,%20quiero%20pedir%20Mojarra" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7c-2 2 3 8 6 8l2-2-3-1-1 1-3-3 1-1-1-2z"/></svg><span>Pedir por WhatsApp</span></a>
+</div>
+</article>
+<article class="card dish reveal" style="--delay:150ms">
+<div class="dish-image"><img class="img-plato" src="images/platos/patacon-relleno.jpg" alt="Patacón Relleno" loading="lazy" decoding="async"><span class="dish-index">03</span>
+</div>
+<div class="card-body"><h3 class="card-title">Patacón Relleno</h3><p class="card-text">Patacón crujiente relleno de carne desmechada, queso y guacamole.</p><a class="dish-order" href="https://wa.me/573133416863?text=Hola,%20quiero%20pedir%20Patacón%20Relleno" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7c-2 2 3 8 6 8l2-2-3-1-1 1-3-3 1-1-1-2z"/></svg><span>Pedir por WhatsApp</span></a>
+</div>
+</article>
+<article class="card dish reveal" style="--delay:225ms">
+<div class="dish-image"><img class="img-plato" src="images/platos/hamburguesa.jpg" alt="Hamburguesa" loading="lazy" decoding="async"><span class="dish-index">04</span>
+</div>
+<div class="card-body"><h3 class="card-title">Hamburguesa</h3><p class="card-text">Hamburguesa jugosa con queso, tocino y vegetales frescos.</p><a class="dish-order" href="https://wa.me/573133416863?text=Hola,%20quiero%20pedir%20Hamburguesa" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7c-2 2 3 8 6 8l2-2-3-1-1 1-3-3 1-1-1-2z"/></svg><span>Pedir por WhatsApp</span></a>
+</div>
+</article>
+</div>
+<div class="menu-band reveal">
+<div><span class="eyebrow">Más sabores por descubrir</span><h3>La carta completa.</h3>
+</div><a class="button primary" href="menu.html"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Ver nuestro menú</span></a>
+</div>
+</section>
+<section id="testimonios" class="section wrap testimonios-section">
+<div class="review-layout">
+<div class="section-heading reveal"><span class="eyebrow">02 / Historias de nuestra mesa</span><h2>Lo que dicen<br><em>nuestros clientes.</em></h2>
+</div>
+<div id="testimoniosCarousel" class="carousel reveal" aria-roledescription="carrusel" aria-label="Testimonios de clientes">
+<div class="carousel-inner" aria-live="off">
+<article class="carousel-item active" >
+<div class="testimonio-card">
+<div class="quote-mark" aria-hidden="true">“</div><blockquote>¡La mejor carne que he probado! Siempre que puedo, vengo aquí.</blockquote>
+<div class="review-author"><img class="testimonio-img" src="images/testimonios/cliente1.jpg" alt="Cliente 1" loading="lazy" width="64" height="64"><span>Juan Pérez</span>
+</div>
+</div>
+</article>
+<article class="carousel-item" hidden>
+<div class="testimonio-card">
+<div class="quote-mark" aria-hidden="true">“</div><blockquote>El ambiente es increíble y la carne siempre está en su punto.</blockquote>
+<div class="review-author"><img class="testimonio-img" src="images/testimonios/cliente2.jpg" alt="Cliente 2" loading="lazy" width="64" height="64"><span>María Gómez</span>
+</div>
+</div>
+</article>
+<article class="carousel-item" hidden>
+<div class="testimonio-card">
+<div class="quote-mark" aria-hidden="true">“</div><blockquote>Recomiendo el asado de tira, ¡es espectacular!</blockquote>
+<div class="review-author"><img class="testimonio-img" src="images/testimonios/cliente3.jpg" alt="Cliente 3" loading="lazy" width="64" height="64"><span>Carlos López</span>
+</div>
+</div>
+</article>
+<article class="carousel-item" hidden>
+<div class="testimonio-card">
+<div class="quote-mark" aria-hidden="true">“</div><blockquote>El servicio es excelente y los precios son justos.</blockquote>
+<div class="review-author"><img class="testimonio-img" src="images/testimonios/cliente4.jpg" alt="Cliente 4" loading="lazy" width="64" height="64"><span>Ana Rodríguez</span>
+</div>
+</div>
+</article>
+</div>
+<div class="carousel-controls"><button type="button" class="carousel-control-prev icon-button" aria-label="Testimonio anterior"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m15 6-6 6 6 6"/></svg></button>
+<div class="carousel-indicators"><button type="button" data-bs-slide-to="0" aria-label="Testimonio 1" aria-current="true"></button><button type="button" data-bs-slide-to="1" aria-label="Testimonio 2"></button><button type="button" data-bs-slide-to="2" aria-label="Testimonio 3"></button><button type="button" data-bs-slide-to="3" aria-label="Testimonio 4"></button>
+</div><button type="button" class="carousel-control-next icon-button" aria-label="Testimonio siguiente"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button><button type="button" class="carousel-pause" aria-label="Pausar testimonios">Pausar</button>
+</div>
+</div>
+</div>
+</section>
+<section id="contacto" class="section wrap contact-section">
+<div class="section-heading reveal"><span class="eyebrow">03 / Ven a visitarnos</span><h2 class="titulo-contacto">La mesa está<br> <em>servida.</em></h2><p>Estamos en Guamal, Meta. Contáctanos para hacer tu pedido.</p>
+</div>
+<div class="contact-grid reveal">
+<article class="contact-card fondo-oscuro-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><h3 class="subtitulo-contacto">Dirección</h3><p class="texto-contacto">Cll 10 # 2-04, Meta, Colombia</p>
+</article>
+<article class="contact-card fondo-oscuro-2"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3 class="subtitulo-contacto">Horario de atención</h3><p class="texto-contacto">Lunes a domingo<br>06:00 – 21:00</p>
+</article>
+<div class="contact-actions"><a class="button outline" href="tel:+573133416863"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2c0 9 7 16 16 16a2 2 0 0 0 2-2v-3l-5-2-2 2a13 13 0 0 1-6-6l2-2z"/></svg><span>+57 313 341 6863</span></a><a class="button outline" href="tel:+573136079066"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2c0 9 7 16 16 16a2 2 0 0 0 2-2v-3l-5-2-2 2a13 13 0 0 1-6-6l2-2z"/></svg><span>+57 313 607 9066</span></a><a class="button primary" href="https://wa.me/573133416863?text=Hola,%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.1-4.7A8.5 8.5 0 1 1 20.5 11.5Z"/><path d="M8 7c-2 2 3 8 6 8l2-2-3-1-1 1-3-3 1-1-1-2z"/></svg><span>Pedir por WhatsApp</span></a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="wrap footer-top"><a class="navbar-brand brand" href="index.html"><img src="images/logo.jpeg" width="52" height="52" alt=""><span><strong>MAMONA’S</strong><small>ASADERO · BAR</small></span></a>
+<div><span class="eyebrow">Encuéntranos</span>
+<div class="social-icons"><a class="social-link" href="https://facebook.com/people/Asadero-Restaurante-Bar-Mamonas/100063804300216/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Facebook</span></a><a class="social-link" href="https://www.instagram.com/asaderobarmamonas?igsh=bTAyNm8zNm92cnM5" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>Instagram</span></a><a class="social-link" href="https://wa.me/573133416863" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg><span>WhatsApp</span></a>
+</div>
+</div><button class="motion-toggle" type="button" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg><span>Ambiente: activo</span></button>
+</div>
+<div class="wrap footer-bottom"><p>© <span id="current-year"></span> Asadero Bar Mamona's. Todos los derechos reservados.</p><p class="developer-info">
             Desarrollado por <strong>Habacuc Developer</strong> |
-            <a href="mailto:habacucdeveloper@gmail.com" class="text-light"
-                target="_blank">habacucdeveloper@gmail.com</a> |
-            Tel: <a href="tel:+573104775802" class="text-light" target="_blank">+57 3104775802</a> |
-            <a href="https://wa.me/573104775802" class="text-light" target="_blank">WhatsApp</a> |
-            <a href="https://github.com/TenebrisOne" class="text-light" target="_blank">GitHub</a>
-        </p>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="js/scripts.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
-    
-
-    <script type="application/ld+json">
+            <a class="text-light" href="mailto:habacucdeveloper@gmail.com" rel="noopener noreferrer" target="_blank">habacucdeveloper@gmail.com</a> |
+            Tel: <a class="text-light" href="tel:+573104775802" rel="noopener noreferrer" target="_blank">+57 3104775802</a> |
+            <a class="text-light" href="https://wa.me/573104775802" rel="noopener noreferrer" target="_blank">WhatsApp</a> |
+            <a class="text-light" href="https://github.com/TenebrisOne" rel="noopener noreferrer" target="_blank">GitHub</a>
+</p>
+</div>
+</footer>
+<script type="application/ld+json">
     {
     "@context": "https://schema.org",
     "@type": "Restaurant",
@@ -295,7 +174,5 @@
     "servesCuisine": "Carne a la llanera"
     }
     </script>
-
 </body>
-
 </html>
